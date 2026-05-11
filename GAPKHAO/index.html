@@ -8,7 +8,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Kanit:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/homepage-sections.css" />
+  <link rel="stylesheet" href="css/trending-curiosity.css" />
 </head>
 <body>
 
@@ -80,338 +82,229 @@
       </div>
     </section>
 
-    <!-- ========== MUST-TRY DISHES ========== -->
+    <!-- ========== MUST-TRY DISHES (4 COLUMNS) ========== -->
     <section class="must-try-section" id="must-try">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="section-tag">Must-Try</span>
-          <h2 class="section-title">เมนูแนะนำที่ห้ามพลาด</h2>
-          <p class="section-sub">Signature dishes that define Thai street food culture</p>
+        <div class="section-header">
+          <h2 class="section-title">Must-Try Dishes</h2>
         </div>
 
         <div class="dishes-grid">
-          <article class="dish-card reveal">
+          <article class="dish-card">
             <div class="dish-image">
-              <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?w=600&q=80" alt="Pad Thai" />
-              <div class="dish-badge">🇹🇭 National Dish</div>
+              <img src="must-try-images/pad-thai.jpg" onerror="this.src='https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600&q=80'" alt="Pad Thai" />
             </div>
             <div class="dish-content">
               <h3>ผัดไทย</h3>
               <h4>Pad Thai</h4>
-              <p>เส้นผัดสูตรลับที่กลายเป็นตัวแทนอาหารไทยระดับโลก หอมกลิ่นกุ้งแห้ง หวานมัน เปรี้ยวนิดๆ</p>
-              <button class="btn btn--primary btn--sm find-near-btn">Find Near Me →</button>
+              <button class="find-near-btn">🔍 Find Near Me</button>
             </div>
           </article>
 
-          <article class="dish-card reveal">
+          <article class="dish-card">
             <div class="dish-image">
-              <img src="https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=600&q=80" alt="Som Tam" />
-              <div class="dish-badge">🌶️ Spicy</div>
+              <img src="must-try-images/som-tam.jpg" onerror="this.src='https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80'" alt="Som Tam" />
             </div>
             <div class="dish-content">
               <h3>ส้มตำ</h3>
-              <h4>Papaya Salad</h4>
-              <p>ตำจากอีสาน รสจัดจ้าน เปรี้ยว เค็ม หวาน เผ็ด ครบทุกรส พร้อมกุ้งสด ปูนา</p>
-              <button class="btn btn--primary btn--sm find-near-btn">Find Near Me →</button>
+              <h4>Som Tam</h4>
+              <button class="find-near-btn">🔍 Find Near Me</button>
             </div>
           </article>
 
-          <article class="dish-card reveal">
+          <article class="dish-card">
             <div class="dish-image">
-              <img src="https://images.unsplash.com/photo-1555126634-323283e090fa?w=600&q=80" alt="Boat Noodles" />
-              <div class="dish-badge">⭐ Local Favorite</div>
+              <img src="must-try-images/boat-noodles.jpg" onerror="this.src='https://images.unsplash.com/photo-1612874742237-415c69f18133?w=600&q=80'" alt="Boat Noodles" />
             </div>
             <div class="dish-content">
               <h3>ก๋วยเตี๋ยวเรือ</h3>
               <h4>Boat Noodles</h4>
-              <p>ก๋วยเตี๋ยวชามเล็กรสจัดจ้าน น้ำซุปเข้มข้น กินทีละหลายชาม ประเพณีดั้งเดิมจากตลาดน้ำ</p>
-              <button class="btn btn--primary btn--sm find-near-btn">Find Near Me →</button>
+              <button class="find-near-btn">🔍 Find Near Me</button>
             </div>
           </article>
 
-          <article class="dish-card reveal">
+          <article class="dish-card">
             <div class="dish-image">
-              <img src="https://images.unsplash.com/photo-1604085792782-8d92f276d7d8?w=600&q=80" alt="Mango Sticky Rice" />
-              <div class="dish-badge">🥭 Dessert</div>
+              <img src="must-try-images/mango-sticky-rice.jpg" onerror="this.src='https://images.unsplash.com/photo-1599599810694-b5ac4dd64b73?w=600&q=80'" alt="Mango Sticky Rice" />
             </div>
             <div class="dish-content">
               <h3>ข้าวเหนียวมะม่วง</h3>
               <h4>Mango Sticky Rice</h4>
-              <p>ของหวานไทยระดับตำนาน ข้าวเหนียวนุ่ม กะทิหอม มะม่วงสุกหวานฉ่ำ</p>
-              <button class="btn btn--primary btn--sm find-near-btn">Find Near Me →</button>
+              <button class="find-near-btn">🔍 Find Near Me</button>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ========== TRENDING AREAS ========== -->
-    <section class="trending-areas-section" id="trending">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-tag">Trending</span>
-          <h2 class="section-title">ย่านสตรีทฟู้ดสุดฮิต</h2>
-          <p class="section-sub">Where locals eat — the best street food neighborhoods</p>
+    <!-- ========== TWO-PANEL ROW: MAP & TIPS ========== -->
+    <section class="two-panel-row">
+      <!-- Left Panel: Trending Destinations -->
+      <div class="trending-panel">
+        <h2>Trending Street Food Destinations</h2>
+        
+        <!-- Decorative Jasmine Flowers -->
+        <div class="jasmine-flower flower-1"></div>
+        <div class="jasmine-flower flower-2"></div>
+        <div class="jasmine-flower flower-3"></div>
+        
+        <!-- Decorative Kranok Motifs -->
+        <div class="kranok-motif kranok-1">🌿</div>
+        <div class="kranok-motif kranok-2">🌿</div>
+        
+        <div class="bangkok-map">
+          <div class="river-path"></div>
+          
+          <!-- Temple Spires -->
+          <div class="temple-spire spire-1"></div>
+          <div class="temple-spire spire-2"></div>
+          <div class="temple-spire spire-3"></div>
+          
+          <div class="location-pin pin-chinatown">
+            <div class="pin-label">Chinatown</div>
+          </div>
+          
+          <div class="location-pin pin-center">
+            <div class="pin-label">Food Staller</div>
+          </div>
+          
+          <div class="location-pin pin-right">
+            <div class="pin-label">Street Lamp</div>
+          </div>
         </div>
+      </div>
 
-        <div class="areas-grid">
-          <article class="area-card reveal">
-            <div class="area-image">
-              <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=700&q=80" alt="Yaowarat" />
-              <div class="area-overlay">
-                <span class="area-rating">🔥 Very Busy</span>
-              </div>
-            </div>
-            <div class="area-content">
-              <h3>เยาวราช</h3>
-              <h4>Yaowarat (Chinatown)</h4>
-              <div class="area-meta">
-                <span class="area-time">⏰ 6 PM - 2 AM</span>
-                <span class="area-crowd">👥 Very Crowded</span>
-              </div>
-              <p class="area-specialty">🍜 Signature: ก๋วยเตี๋ยวเป็ดย่าง, หอยทอด, ปูผัดผงกะหรี่</p>
-              <a href="explore.html" class="area-link">Explore Area →</a>
-            </div>
-          </article>
-
-          <article class="area-card reveal">
-            <div class="area-image">
-              <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=700&q=80" alt="Ban Tad Thong" />
-              <div class="area-overlay">
-                <span class="area-rating">🔥 Hot Spot</span>
-              </div>
-            </div>
-            <div class="area-content">
-              <h3>บรรทัดทอง</h3>
-              <h4>Ban Tad Thong</h4>
-              <div class="area-meta">
-                <span class="area-time">⏰ 5 PM - 12 AM</span>
-                <span class="area-crowd">👥 Moderate</span>
-              </div>
-              <p class="area-specialty">🍢 Signature: หมูสะเต๊ะ, ข้าวหมูแดง, ก๋วยจั๊บ</p>
-              <a href="explore.html" class="area-link">Explore Area →</a>
-            </div>
-          </article>
-
-          <article class="area-card reveal">
-            <div class="area-image">
-              <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=700&q=80" alt="Talat Phlu" />
-              <div class="area-overlay">
-                <span class="area-rating">✨ Hidden Gem</span>
-              </div>
-            </div>
-            <div class="area-content">
-              <h3>ตลาดพลู</h3>
-              <h4>Talat Phlu</h4>
-              <div class="area-meta">
-                <span class="area-time">⏰ 6 AM - 9 PM</span>
-                <span class="area-crowd">👥 Local Vibe</span>
-              </div>
-              <p class="area-specialty">🍳 Signature: ข้าวราดแกง, ก๋วยเตี๋ยวต้มยำ, ขนมไทย</p>
-              <a href="explore.html" class="area-link">Explore Area →</a>
-            </div>
-          </article>
+      <!-- Right Panel: Tips -->
+      <div class="tips-panel">
+        <!-- Decorative Icons -->
+        <div class="tiffin-carrier">🍱</div>
+        <div class="wok-icon">🍳</div>
+        
+        <div class="section-label">Tips & Etiquette</div>
+        <h2>Curiosity Counter</h2>
+        
+        <div class="curiosity-frame">
+          <div class="curiosity-content">
+            <ul>
+              <li>Retheat the menu and say "หนึ่งที่" (one taste)</li>
+              <li>Adjust spice level: "ไม่เผ็ด" and anced to "เผ็ดมาก" (every spics)</li>
+              <li>Use table condiments to customize your dish</li>
+              <li>Long queues = culicious food worth waiting for</li>
+              <li>Catch ½ king at recnt street stalls</li>
+            </ul>
+          </div>
         </div>
+        
+        <!-- Bronze Food Icons -->
+        <div class="food-icons">
+          <div class="food-icon">🧺</div>
+          <div class="food-icon">☕</div>
+          <div class="food-icon">🍳</div>
+          <div class="food-icon">🍲</div>
+        </div>
+        
+        <div class="price-tag">Price: 40-100฿</div>
       </div>
     </section>
 
-    <!-- ========== STREET FOOD TIPS ========== -->
-    <section class="tips-section" id="tips">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-tag">Tips & Etiquette</span>
-          <h2 class="section-title">เกร็ดความรู้การกินสตรีทฟู้ด</h2>
-          <p class="section-sub">Insider knowledge for the best street food experience</p>
+    <!-- ========== BOTTOM TWO-PANEL ROW: PLANNER & COMMUNITY ========== -->
+    <section class="bottom-two-panel">
+      <!-- Left Panel: Quick Planner -->
+      <div class="planner-panel">
+        <div class="section-label">Quick Planner</div>
+        <h2>Voice of the Street</h2>
+        
+        <div class="tuktuk">
+          <div class="tuktuk-roof"></div>
+          <div class="tuktuk-body"></div>
+          <div class="tuktuk-wheel"></div>
+          <div class="tuktuk-wheel"></div>
         </div>
-
-        <div class="tips-layout">
-          <div class="tips-main reveal">
-            <div class="tip-card tip-featured">
-              <div class="tip-icon">🍽️</div>
-              <h3>วิธีสั่งอาหารแบบคนไทย</h3>
-              <p>ชี้เมนูที่ต้องการ บอกจำนวน "หนึ่งที่" "สองที่" และระดับความเผ็ด "ไม่เผ็ด" "เผ็ดน้อย" "เผ็ดมาก"</p>
-            </div>
-
-            <div class="tip-card">
-              <div class="tip-icon">🥢</div>
-              <h3>เครื่องปรุงบนโต๊ะ</h3>
-              <ul class="tip-list">
-                <li><strong>น้ำตาล:</strong> เพิ่มความหวาน</li>
-                <li><strong>น้ำส้ม:</strong> เพิ่มความเปรี้ยว</li>
-                <li><strong>พริกป่น:</strong> เพิ่มความเผ็ด</li>
-                <li><strong>น้ำปลา:</strong> เพิ่มความเค็ม</li>
-              </ul>
-              <p class="tip-note">ปรุงรสตามใจชอบได้เลย!</p>
+        
+        <div class="itinerary-card">
+          <div class="itinerary-header">⏱ 2 Hours · 4 Steps</div>
+          
+          <div class="itinerary-step">
+            <div class="step-number">1</div>
+            <div class="step-info">
+              <div class="step-name">Pad Thai @ Thip Samai</div>
+              <div class="step-meta">30 min · ⭐ 4.8</div>
             </div>
           </div>
-
-          <div class="tips-sidebar reveal">
-            <div class="tip-card tip-highlight">
-              <div class="tip-icon">👀</div>
-              <h3>Queue Logic</h3>
-              <p><strong>ร้านที่คนเยอะ = ร้านอร่อย</strong></p>
-              <p>คนไทยไม่กลัวรอคิว ถ้าเห็นคนยืนรอเยอะๆ แสดงว่าอาหารอร่อยแน่นอน</p>
+          
+          <div class="itinerary-step">
+            <div class="step-number">2</div>
+            <div class="step-info">
+              <div class="step-name">Mango Sticky Rice</div>
+              <div class="step-meta">25 min · ⭐ 4.8</div>
             </div>
-
-            <div class="tip-card">
-              <div class="tip-icon">💰</div>
-              <h3>ราคาโดยเฉลี่ย</h3>
-              <ul class="tip-list">
-                <li>อาหารจานหลัก: 40-80 บาท</li>
-                <li>ของหวาน: 20-50 บาท</li>
-                <li>เครื่องดื่ม: 15-30 บาท</li>
-              </ul>
+          </div>
+          
+          <div class="itinerary-step">
+            <div class="step-number">3</div>
+            <div class="step-info">
+              <div class="step-name">Boat Noodles</div>
+              <div class="step-meta">25 min · ⭐ 4.7</div>
             </div>
-
-            <div class="tip-card">
-              <div class="tip-icon">🧼</div>
-              <h3>Safety Tips</h3>
-              <p>เลือกร้านที่มีคนเยอะ อาหารสดใหม่ ปรุงใหม่ๆ และมีความสะอาด</p>
+          </div>
+          
+          <div class="itinerary-step">
+            <div class="step-number">4</div>
+            <div class="step-info">
+              <div class="step-name">Thai Tea @ Cha Tra Hue</div>
+              <div class="step-meta">15 min · ⭐ 4.6</div>
             </div>
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- ========== PLANNER PREVIEW ========== -->
-    <section class="planner-preview-section" id="planner-preview">
-      <div class="container">
-        <div class="planner-preview-content reveal">
-          <div class="planner-preview-text">
-            <span class="section-tag">Quick Planner</span>
-            <h2 class="planner-preview-title">มีเวลาแค่ 3 ชั่วโมงในกรุงเทพฯ<br />กินอะไรดี?</h2>
-            <p class="planner-preview-desc">
-              ให้เราช่วยวางแผนการกินให้คุณ! เลือกเวลา เลือกย่าน เลือกเมนูที่ชอบ 
-              แล้วเราจะจัดเส้นทางที่ลงตัวที่สุดให้คุณ
-            </p>
-            <div class="planner-preview-features">
-              <div class="preview-feature">
-                <span class="feature-icon">⏱️</span>
-                <span>ประหยัดเวลา</span>
-              </div>
-              <div class="preview-feature">
-                <span class="feature-icon">🗺️</span>
-                <span>เส้นทางที่ดีที่สุด</span>
-              </div>
-              <div class="preview-feature">
-                <span class="feature-icon">⭐</span>
-                <span>ร้านแนะนำ</span>
-              </div>
+      <!-- Right Panel: Community Memory Wall -->
+      <div class="community-panel">
+        <div class="section-label">Community</div>
+        <h2>Voice of the Street</h2>
+        <div class="subtitle">Memory Wall</div>
+        
+        <div class="memory-wall">
+          <div class="polaroid-card">
+            <div class="polaroid-image">
+              <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=300&q=80" alt="Community memory" />
             </div>
-            <a href="planer.html" class="btn btn--primary btn-large">สร้างแผนการกินของคุณ →</a>
+            <div class="polaroid-username">@foodlover_bkk</div>
           </div>
-          <div class="planner-preview-visual reveal delay-1">
-            <div class="preview-card">
-              <div class="preview-card-header">
-                <span class="preview-time">🕐 3 Hours</span>
-                <span class="preview-stops">📍 4 Stops</span>
-              </div>
-              <div class="preview-route">
-                <div class="route-stop">
-                  <span class="stop-number">1</span>
-                  <div class="stop-info">
-                    <strong>Pad Thai @ Thip Samai</strong>
-                    <small>30 min · ⭐ 4.9</small>
-                  </div>
-                </div>
-                <div class="route-stop">
-                  <span class="stop-number">2</span>
-                  <div class="stop-info">
-                    <strong>Mango Sticky Rice</strong>
-                    <small>20 min · ⭐ 4.8</small>
-                  </div>
-                </div>
-                <div class="route-stop">
-                  <span class="stop-number">3</span>
-                  <div class="stop-info">
-                    <strong>Boat Noodles</strong>
-                    <small>25 min · ⭐ 4.7</small>
-                  </div>
-                </div>
-                <div class="route-stop">
-                  <span class="stop-number">4</span>
-                  <div class="stop-info">
-                    <strong>Thai Tea @ Cha Tra Mue</strong>
-                    <small>15 min · ⭐ 4.9</small>
-                  </div>
-                </div>
-              </div>
+          
+          <div class="polaroid-card">
+            <div class="polaroid-image">
+              <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=300&q=80" alt="Community memory" />
             </div>
+            <div class="polaroid-username">@streetfood_th</div>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== VOICE OF THE STREET ========== -->
-    <section class="voice-section" id="voice">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-tag">Community</span>
-          <h2 class="section-title">Voice of the Street</h2>
-          <p class="section-sub">Stories from the heart of Thai street food culture</p>
-        </div>
-
-        <div class="voice-layout">
-          <!-- Vendor Stories -->
-          <div class="vendor-stories reveal">
-            <h3 class="voice-subtitle">🎤 เสียงจากพ่อค้าแม่ค้า</h3>
-            
-            <article class="vendor-card">
-              <div class="vendor-image">
-                <img src="https://images.unsplash.com/photo-1562802378-063ec186a863?w=400&q=80" alt="Vendor" />
-              </div>
-              <div class="vendor-content">
-                <h4>แม่เจ๊ — ผัดไทยประตูผี 40 ปี</h4>
-                <p class="vendor-quote">"ลูกค้าบางคนมากินตั้งแต่เด็ก ตอนนี้พามาลูกมากินแล้ว รสชาติเดิมไม่เคยเปลี่ยน"</p>
-                <a href="stories.html" class="vendor-link">อ่านเรื่องราวเต็ม →</a>
-              </div>
-            </article>
-
-            <article class="vendor-card">
-              <div class="vendor-image">
-                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&q=80" alt="Vendor" />
-              </div>
-              <div class="vendor-content">
-                <h4>ลุงสมชาย — ก๋วยเตี๋ยวเรือ 3 ชั่วอายุคน</h4>
-                <p class="vendor-quote">"สูตรนี้ส่งต่อมาจากปู่ ต้มน้ำซุปทุกวัน ไม่มีวันข้ามคืน"</p>
-                <a href="stories.html" class="vendor-link">อ่านเรื่องราวเต็ม →</a>
-              </div>
-            </article>
+          
+          <div class="polaroid-card">
+            <div class="polaroid-image">
+              <img src="https://images.unsplash.com/photo-1562802378-063ec186a863?w=300&q=80" alt="Community memory" />
+            </div>
+            <div class="polaroid-username">@bangkok_eats</div>
           </div>
-
-          <!-- Community Feed -->
-          <div class="community-feed reveal delay-1">
-            <h3 class="voice-subtitle">📸 #GAPKHAO Community</h3>
-            <div class="feed-grid">
-              <div class="feed-item">
-                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=300&q=80" alt="Community post" />
-                <div class="feed-overlay">
-                  <span class="feed-user">@foodlover_bkk</span>
-                </div>
-              </div>
-              <div class="feed-item">
-                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=300&q=80" alt="Community post" />
-                <div class="feed-overlay">
-                  <span class="feed-user">@streetfood_th</span>
-                </div>
-              </div>
-              <div class="feed-item">
-                <img src="https://images.unsplash.com/photo-1562802378-063ec186a863?w=300&q=80" alt="Community post" />
-                <div class="feed-overlay">
-                  <span class="feed-user">@bangkok_eats</span>
-                </div>
-              </div>
-              <div class="feed-item">
-                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&q=80" alt="Community post" />
-                <div class="feed-overlay">
-                  <span class="feed-user">@thai_food_diary</span>
-                </div>
-              </div>
+          
+          <div class="polaroid-card">
+            <div class="polaroid-image">
+              <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&q=80" alt="Community memory" />
             </div>
-            <div class="feed-cta">
-              <p>แชร์ประสบการณ์สตรีทฟู้ดของคุณ</p>
-              <button class="btn btn--outline">#GAPKHAO</button>
+            <div class="polaroid-username">@thai_food_diary</div>
+          </div>
+          
+          <div class="polaroid-card">
+            <div class="polaroid-image">
+              <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=300&q=80" alt="Community memory" />
             </div>
+            <div class="polaroid-username">@pad_thai_lover</div>
+          </div>
+          
+          <div class="polaroid-card">
+            <div class="polaroid-image">
+              <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=300&q=80" alt="Community memory" />
+            </div>
+            <div class="polaroid-username">@som_tam_addict</div>
           </div>
         </div>
       </div>
@@ -456,6 +349,8 @@
   <!-- Toast notification -->
   <div class="toast" id="toast"></div>
 
-  <script src="main.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/homepage-sections.js"></script>
+  <script src="js/trending-navigation.js"></script>
 </body>
 </html>

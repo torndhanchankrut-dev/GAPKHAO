@@ -1,0 +1,93 @@
+═══════════════════════════════════════════════════════════════
+  GAPKHAO - NEW HOME PAGE SECTIONS INSTALLATION GUIDE
+═══════════════════════════════════════════════════════════════
+
+✅ COMPLETED:
+1. ✓ Removed History from navigation bar (all pages)
+2. ✓ Fixed navbar scroll issue (black on all pages except home)
+3. ✓ Updated hero banner to use local images
+4. ✓ Created CSS styles for all 5 new sections
+5. ✓ Added JavaScript functionality
+
+📋 WHAT YOU NEED TO DO:
+
+STEP 1: Add Your Street Food Images
+────────────────────────────────────
+Save your 4 Thai street food images to:
+  c:\Users\HP\Downloads\GAPKHAO\images\
+
+With these exact names:
+  - street-food-1.jpg (busy night market with yellow signs)
+  - street-food-2.jpg (night market with orange signage)
+  - street-food-3.jpg (chef cooking with fire/flames)
+  - street-food-4.jpg (street food vendors in red aprons)
+
+STEP 2: Replace History Section in index.html
+──────────────────────────────────────────────
+1. Open: c:\Users\HP\Downloads\GAPKHAO\index.html
+2. Find the line: <!-- ========== HISTORY SECTION ========== -->
+   (around line 83)
+3. Delete EVERYTHING from that line down to (but not including):
+   </main>
+4. Open: c:\Users\HP\Downloads\GAPKHAO\NEW_SECTIONS.html
+5. Copy ALL the content from NEW_SECTIONS.html
+6. Paste it where you deleted the history section
+7. Save index.html
+
+═══════════════════════════════════════════════════════════════
+
+🎉 NEW SECTIONS INCLUDED:
+
+1. Must-Try Dishes (เมนูแนะนำที่ห้ามพลาด)
+   - 4 signature Thai dishes with images
+   - "Find Near Me" buttons that link to Explore page
+   - Hover animations and badges
+
+2. Trending Areas (ย่านสตรีทฟู้ดสุดฮิต)
+   - 3 popular street food neighborhoods
+   - Yaowarat, Ban Tad Thong, Talat Phlu
+   - Operating hours, crowd levels, signature dishes
+
+3. Street Food Tips & Etiquette (เกร็ดความรู้การกินสตรีทฟู้ด)
+   - How to order like a local
+   - Condiment guide
+   - Queue logic
+   - Average prices
+   - Safety tips
+
+4. Planner Preview (ทางลัดวางแผนการกิน)
+   - "3 hours in Bangkok" call-to-action
+   - Sample itinerary preview
+   - Links to Planer page
+
+5. Voice of the Street (Community & Reviews)
+   - Vendor stories with quotes
+   - Community Instagram-style feed
+   - #GAPKHAO hashtag promotion
+
+═══════════════════════════════════════════════════════════════
+
+🎨 DESIGN FEATURES:
+- Responsive grid layouts
+- Smooth hover animations
+- Card-based design system
+- Thai-inspired color palette
+- Mobile-friendly
+- Scroll reveal animations
+
+═══════════════════════════════════════════════════════════════
+
+📁 FILES MODIFIED:
+✓ style.css - Added all new section styles
+✓ main.js - Added Find Near Me button functionality
+✓ index.html - Ready for new sections (follow Step 2 above)
+
+📁 FILES CREATED:
+✓ NEW_SECTIONS.html - Contains all 5 new sections HTML
+✓ images/README.txt - Instructions for adding images
+✓ INSTRUCTIONS.txt - This file
+
+═══════════════════════════════════════════════════════════════
+
+Need help? All CSS and JavaScript are already in place!
+Just complete Steps 1 and 2 above and you're done! 🚀
