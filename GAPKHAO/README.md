@@ -53,6 +53,7 @@ GAPKHAO/
 
 ### Street Life Page
 - ✅ **Interactive Story Modals** - Click any of 5 cards to read full stories
+- ✅ **Custom Images** - Add your own images to `street-life-images/` folder
 - ✅ 5 Detailed Stories:
   - 🍚 แม่ค้าข้าวผัดตำนานย่านเยาวราช (Fried Rice Legend)
   - 🏛️ ซอยวัดกลางเมือง (Temple Alley)
@@ -61,6 +62,7 @@ GAPKHAO/
   - 🌃 Bangkok After Dark (City That Never Sleeps)
 - ✅ Full-screen modal experience with Thai typography
 - ✅ Rich content: hero images, quotes, highlights, location info
+- ✅ Automatic fallback to placeholder images
 
 ### General
 - ✅ Working navigation between all pages

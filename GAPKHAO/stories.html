@@ -9,6 +9,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Kanit:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/stories-video.css" />
+  <link rel="stylesheet" href="css/stories-blog.css" />
 </head>
 <body>
 
@@ -46,29 +48,46 @@
           <!-- Video Column -->
           <div class="stories-videos reveal">
             <h3 class="stories-col-title">Street Food Video</h3>
+            
+            <!-- Main Video Player -->
             <div class="video-feature">
-              <div class="video-thumb">
-                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=700&q=80" alt="Bangkok Street Food video" />
-                <button class="play-btn" aria-label="Play video">▶</button>
+              <div class="video-player" id="mainVideoPlayer">
+                <iframe 
+                  id="mainVideoIframe"
+                  width="100%" 
+                  height="100%" 
+                  src="https://www.youtube.com/embed/fEHnX0ED1dI" 
+                  title="YouTube video player" 
+                  frameborder="0" 
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                  allowfullscreen>
+                </iframe>
               </div>
               <div class="video-meta">
-                <h4>ริมทางบางกอก Bangkok Street Food | Brief by Kodey</h4>
-                <p>GoodDayOfficial</p>
-                <span>561k view</span>
+                <h4 id="mainVideoTitle">ริมทางบางกอก Bangkok Street Food | Brief by Kodey</h4>
+                <p id="mainVideoChannel">GoodDayOfficial</p>
+                <span id="mainVideoViews">561k views</span>
               </div>
             </div>
+            
+            <!-- Video Thumbnails Row -->
             <div class="video-thumbs-row">
-              <div class="video-thumb-sm">
-                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=300&q=80" alt="video 2" />
+              <div class="video-thumb-sm" data-video-id="r2QGqN8LyU4" data-title="ตลาดพลู จากชุมชนสวนพลู สู่ศูนย์รวมอาหารสตรีทฟู้ด | Brief by Kodey" data-channel="GoodDayOfficial" data-views="175k views">
+                <img src="https://img.youtube.com/vi/r2QGqN8LyU4/mqdefault.jpg" alt="ตลาดพลู" />
                 <button class="play-btn play-btn--sm" aria-label="Play">▶</button>
+                <div class="video-duration">12:45</div>
               </div>
-              <div class="video-thumb-sm">
-                <img src="https://images.unsplash.com/photo-1562802378-063ec186a863?w=300&q=80" alt="video 3" />
+              
+              <div class="video-thumb-sm" data-video-id="4ehNo4zhwkQ" data-title="$100 Thailand Street Food Challenge!! Budget Bombshell!!" data-channel="Best Ever Food Review Show" data-views="5.1m views">
+                <img src="https://img.youtube.com/vi/4ehNo4zhwkQ/mqdefault.jpg" alt="Thailand Street Food Challenge" />
                 <button class="play-btn play-btn--sm" aria-label="Play">▶</button>
+                <div class="video-duration">18:32</div>
               </div>
-              <div class="video-thumb-sm">
-                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&q=80" alt="video 4" />
+              
+              <div class="video-thumb-sm" data-video-id="JkXJEzxYt5I" data-title="INSANE THAI STREET FOOD SKILLS 🇹🇭🔥 YOU WON'T BELIEVE YOUR EYES!" data-channel="FOOD WALK ASIA and FOOD DILEX" data-views="39k views">
+                <img src="https://img.youtube.com/vi/JkXJEzxYt5I/mqdefault.jpg" alt="Thai Street Food Skills" />
                 <button class="play-btn play-btn--sm" aria-label="Play">▶</button>
+                <div class="video-duration">15:20</div>
               </div>
             </div>
           </div>
@@ -143,5 +162,7 @@
   <div class="toast" id="toast"></div>
 
   <script src="js/main.js"></script>
+  <script src="js/stories-video.js"></script>
+  <script src="js/stories-blog.js"></script>
 </body>
 </html>

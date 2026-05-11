@@ -201,14 +201,23 @@ class StoryModal {
       
       card.setAttribute('data-story-id', storyIds[index]);
       card.addEventListener('click', () => {
-        this.open(storyIds[index]);
+        // Get the image from the clicked card
+        const cardImage = card.querySelector('img');
+        const imageSrc = cardImage ? cardImage.src : null;
+        
+        this.open(storyIds[index], imageSrc);
       });
     });
   }
 
-  open(storyId) {
+  open(storyId, cardImageSrc = null) {
     const story = storiesData[storyId];
     if (!story) return;
+
+    // Use card image if provided, otherwise use default
+    if (cardImageSrc) {
+      story.heroImage = cardImageSrc;
+    }
 
     this.currentStory = story;
     this.render(story);
