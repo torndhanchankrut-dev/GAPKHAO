@@ -156,6 +156,23 @@
   font-weight: 700;
 }
 
+/* ── Full Width Video Layout ────────────────────────────────── */
+.stories-videos-full {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.stories-videos-full .video-feature {
+  margin-bottom: 2.5rem;
+}
+
+.stories-videos-full .video-thumbs-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
 /* ── Responsive Design ────────────────────────────────────── */
 
 /* Tablet (768px - 1024px) */

@@ -591,3 +591,69 @@ if (document.readyState === 'loading') {
 } else {
   new BlogGrid();
 }
+
+
+// Horizontal Blogs Page Manager
+class HorizontalBlogsPage {
+  constructor() {
+    this.blogModal = new BlogModal();
+    this.init();
+  }
+
+  init() {
+    const blogsGrid = document.getElementById('blogsHorizontalGrid');
+    if (!blogsGrid) return; // Not on blogs page
+
+    this.renderHorizontalBlogs();
+  }
+
+  renderHorizontalBlogs() {
+    const blogsGrid = document.getElementById('blogsHorizontalGrid');
+    
+    blogsGrid.innerHTML = blogsData.map((blog, index) => `
+      <article class="blog-card-horizontal" data-blog-id="${blog.id}">
+        <div class="blog-card-h-image">
+          <div class="blog-card-h-number">${String(index + 1).padStart(2, '0')}</div>
+          <img src="${blog.image}" alt="${blog.title}" />
+        </div>
+        <div class="blog-card-h-content">
+          <span class="blog-card-h-area">${blog.area}</span>
+          <h2 class="blog-card-h-title">${blog.title}</h2>
+          <p class="blog-card-h-excerpt">${blog.excerpt}</p>
+          <div class="blog-card-h-meta">
+            <span>✍️ ${blog.author}</span>
+            <span>•</span>
+            <span>📅 ${blog.date}</span>
+            <span>•</span>
+            <span>⏱️ ${blog.readTime}</span>
+          </div>
+          <div class="blog-card-h-read-more">
+            อ่านเรื่องเต็ม →
+          </div>
+        </div>
+      </article>
+    `).join('');
+
+    // Attach click handlers
+    this.attachCardHandlers();
+  }
+
+  attachCardHandlers() {
+    const blogCards = document.querySelectorAll('.blog-card-horizontal');
+    blogCards.forEach(card => {
+      card.addEventListener('click', () => {
+        const blogId = card.getAttribute('data-blog-id');
+        this.blogModal.open(blogId);
+      });
+    });
+  }
+}
+
+// Initialize Horizontal Blogs Page when DOM is ready
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', () => {
+    new HorizontalBlogsPage();
+  });
+} else {
+  new HorizontalBlogsPage();
+}
